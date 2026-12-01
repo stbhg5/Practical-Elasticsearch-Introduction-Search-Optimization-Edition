@@ -54,6 +54,7 @@
     <a href="https://stbhg5.tistory.com/1322">숫자/날짜의 값에 대해 범위 조건으로 데이터를 조회하고 싶을 때 (range)</a><br/>
     <a href="https://stbhg5.tistory.com/1326">특정 조건을 만족하는 데이터 위주로 상위 노출 시키고 싶을 때 (bool : should)</a><br/>
     <a href="https://stbhg5.tistory.com/1329">[실습] 검색 결과 중 평점이 높고 좋아요 수가 많은 글을 상위에 노출시키고 싶은 경우</a><br/>
+    <a href="https://stbhg5.tistory.com/1332">오타가 있더라도 유사한 단어를 포함한 데이터를 조회하고 싶을 때 (fuzziness)</a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
