@@ -56,6 +56,8 @@
     <a href="https://stbhg5.tistory.com/1329">[실습] 검색 결과 중 평점이 높고 좋아요 수가 많은 글을 상위에 노출시키고 싶은 경우</a><br/>
     <a href="https://stbhg5.tistory.com/1332">오타가 있더라도 유사한 단어를 포함한 데이터를 조회하고 싶을 때 (fuzziness)</a><br/>
     <a href="https://stbhg5.tistory.com/1335">여러 필드(ex. 제목, 내용)에서 검색 키워드가 포함된 데이터를 조회하고 싶을 때 (multi_match)</a><br/>
+    <a href="https://stbhg5.tistory.com/1339">검색한 키워드를 하이라이팅 처리하고 싶을 때 (highlight)</a><br/>
+    <a href="https://stbhg5.tistory.com/1340">페이지네이션 (Pagination), 정렬(Sorting)</a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
