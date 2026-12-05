@@ -59,6 +59,11 @@
     <a href="https://stbhg5.tistory.com/1339">검색한 키워드를 하이라이팅 처리하고 싶을 때 (highlight)</a><br/>
     <a href="https://stbhg5.tistory.com/1340">페이지네이션 (Pagination), 정렬(Sorting)</a><br/>
     <a href="https://stbhg5.tistory.com/1343">하나의 필드에 text와 keyword 타입을 동시에 사용하고 싶을 때 (Multi Field)</a><br/>
+    <a href="https://stbhg5.tistory.com/1345">검색 키워드를 일부 입력했을 때 검색어를 추천해주는 기능 (자동 완성 기능)</a><br/>
+    <br/><br/>
+
+<h2><h2/>
+    <a href=""></a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
