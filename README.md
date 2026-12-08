@@ -65,6 +65,7 @@
 <h2>7. [프로젝트] Elasticsearch로 쿠팡의 상품 검색 기능 구현하기<h2/>
     <a href="https://stbhg5.tistory.com/1349">프로젝트 설명 / 요구 사항 (상품 검색 기능, 자동 완성 기능)</a><br/>
     <a href="https://stbhg5.tistory.com/1350">기존 프로젝트 구조 살펴보기</a><br/>
+    <a href="https://stbhg5.tistory.com/1353">인프라 아키텍처 설계하기</a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
