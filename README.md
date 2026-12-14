@@ -67,6 +67,7 @@
     <a href="https://stbhg5.tistory.com/1350">기존 프로젝트 구조 살펴보기</a><br/>
     <a href="https://stbhg5.tistory.com/1353">인프라 아키텍처 설계하기</a><br/>
     <a href="https://stbhg5.tistory.com/1357">[실습] 인덱스 생성 / 매핑 정의 / 여러 필드에 걸쳐 검색하기</a><br/>
+    <a href="https://stbhg5.tistory.com/1362">[실습] 대소문자 구분 없이 검색 / 단어 순서 상관없이 검색 / HTML 태그 섞이지 않게 검색</a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
