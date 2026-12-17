@@ -70,6 +70,8 @@
     <a href="https://stbhg5.tistory.com/1362">[실습] 대소문자 구분 없이 검색 / 단어 순서 상관없이 검색 / HTML 태그 섞이지 않게 검색</a><br/>
     <a href="https://stbhg5.tistory.com/1363">[실습] 한글, 영어 검색 / 동의어 기반 검색 / 필터링</a><br/>
     <a href="https://stbhg5.tistory.com/1365">[실습] 특정 조건 상위 노출 / 오타 허용 검색 / 하이라이팅 처리 / 페이지네이션</a><br/>
+    <a href="https://stbhg5.tistory.com/1367">[실습] 자동 완성 기능</a><br/>
+    <a href="https://stbhg5.tistory.com/1368">최종 쿼리 / 적용 전략 및 순서</a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
