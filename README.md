@@ -74,6 +74,7 @@
     <a href="https://stbhg5.tistory.com/1368">최종 쿼리 / 적용 전략 및 순서</a><br/>
     <a href="https://stbhg5.tistory.com/1371">[실습] Spring Boot에서 인덱스에 맞게 Document 정의하기</a><br/>
     <a href="https://stbhg5.tistory.com/1375">[실습] MySQL에 데이터 삽입/삭제 시 Elasticsearch에도 같이 반영되게 만들기</a><br/>
+    <a href="https://stbhg5.tistory.com/1378">[실습] Spring Boot에서 Elasticsearch 활용해 자동완성 API 만들기</a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
