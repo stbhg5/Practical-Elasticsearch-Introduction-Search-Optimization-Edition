@@ -78,7 +78,8 @@
     <a href="https://stbhg5.tistory.com/1380">[실습] Spring Boot에서 Elasticsearch 활용해 검색 API 만들기</a><br/>
     <br/><br/>
 
-<h2><h2/>
-    <a href=""></a><br/>
+<h2>8. Elastic Cloud를 활용해 현업처럼 Elasticsearch 구축해보기<h2/>
+    <a href="https://stbhg5.tistory.com/1382">현업에서는 Elasticsearch를 직접 구축해서 쓰진 않나요?</a><br/>
+    <a href="https://stbhg5.tistory.com/1383">AWS Opensearch vs Elastic Cloud</a><br/>
     <a href=""></a><br/>
     <br/><br/>
