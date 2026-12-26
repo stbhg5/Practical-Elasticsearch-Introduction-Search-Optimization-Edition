@@ -81,6 +81,6 @@
 <h2>8. Elastic Cloud를 활용해 현업처럼 Elasticsearch 구축해보기<h2/>
     <a href="https://stbhg5.tistory.com/1382">현업에서는 Elasticsearch를 직접 구축해서 쓰진 않나요?</a><br/>
     <a href="https://stbhg5.tistory.com/1383">AWS Opensearch vs Elastic Cloud</a><br/>
-    <a href=""></a><br/>
+    <a href="https://stbhg5.tistory.com/1385">[실습] Elastic Cloud에서 Elasticsearch 생성하기 (+ 가입하기)</a><br/>
     <a href=""></a><br/>
     <br/><br/>
