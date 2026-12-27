@@ -82,5 +82,6 @@
     <a href="https://stbhg5.tistory.com/1382">현업에서는 Elasticsearch를 직접 구축해서 쓰진 않나요?</a><br/>
     <a href="https://stbhg5.tistory.com/1383">AWS Opensearch vs Elastic Cloud</a><br/>
     <a href="https://stbhg5.tistory.com/1385">[실습] Elastic Cloud에서 Elasticsearch 생성하기 (+ 가입하기)</a><br/>
-    <a href=""></a><br/>
+    <a href="https://stbhg5.tistory.com/1387">[실습] Spring Boot에 Elasitc Cloud의 Elasticsearch 연결하기</a><br/>
+    <a href="https://stbhg5.tistory.com/1388">[보충 강의] 비용 나가지 않게 Elastic Cloud 리소스 정리하기</a><br/>
     <br/><br/>
